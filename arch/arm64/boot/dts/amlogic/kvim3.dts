@@ -390,7 +390,7 @@
         
         khadas-hwver {
                 compatible = "khadas-hwver";
-                tca6408status = "okay";
+                status = "okay";
         };
 
         khadas-redled {
